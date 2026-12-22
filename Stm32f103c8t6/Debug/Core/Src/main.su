@@ -1,0 +1,12 @@
+../Core/Src/main.c:96:6:PR_Reset	16	static
+../Core/Src/main.c:103:6:PR_Init	80	static
+../Core/Src/main.c:125:7:PR_Update	48	static
+../Core/Src/main.c:141:6:Generate_Ref_Sine_Table	24	static
+../Core/Src/main.c:149:6:ZMPT_Calibrate_Offset	16	static
+../Core/Src/main.c:161:7:ZMPT_Read_Instant_Voltage	16	static
+../Core/Src/main.c:171:6:System_Recover_From_Break	8	static
+../Core/Src/main.c:193:5:main	32	static
+../Core/Src/main.c:264:6:SystemClock_Config	88	static
+../Core/Src/main.c:307:6:HAL_TIM_PeriodElapsedCallback	40	static
+../Core/Src/main.c:344:6:HAL_TIMEx_BreakCallback	16	static
+../Core/Src/main.c:359:6:Error_Handler	4	static,ignoring_inline_asm
